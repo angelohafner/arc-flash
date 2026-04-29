@@ -1,0 +1,22 @@
+.venv/
+.idea/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+node_modules/
+dist/
+.vite/
+
+typescript/node_modules/
+typescript/dist/
+typescript/vite-dev.log
+typescript/vite-dev.err.log
+typescript/*.tsbuildinfo
+typescript/vite.config.js
+typescript/vite.config.d.ts
+passos para colocar no gcloud.txt
+
+Thumbs.db
+.DS_Store
